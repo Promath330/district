@@ -1,0 +1,23 @@
+{# templates/partials/header.html.twig #}
+<header>
+  <nav class="navbar navbar-expand-lg bg-danger bg-gradient">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="{{ assets/images('the_district_brand/logo_transparent.png') }}" alt="logo_transparent" width="100px" />
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-evenly" id="navbarNav">
+        <ul class="navbar-nav fs-2">
+          <li class="nav-item"><a class="nav-link text-white" href="{{ path('app_catalogue') }}">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="{{ path('categorie') }}">Catégorie</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="{{ path('plats') }}">Plats</a></li>
+        {#
+          <li class="nav-item"><a class="nav-link text-white" href="{{ path('contact') }}">Contact</a></li>
+        #}
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

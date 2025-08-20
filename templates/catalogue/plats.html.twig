@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<!-- Déclare le type de document, ici HTML5 -->
+<html lang="fr">
+  <!-- Début du document HTML avec une langue définie sur le français -->
+
+  <head>
+    <!-- Balises de métadonnées et liens externes nécessaires pour la page -->
+    <link
+      rel="shortcut icon"
+      href="images_the_district/the_district_brand/favicon.png"
+      type="image/png"
+    />
+    <!-- Icône de la page affichée dans l'onglet du navigateur -->
+    <meta charset="UTF-8" />
+    <!-- Déclare l'encodage des caractères utilisé, ici UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Adaptation de la page pour les écrans de mobile -->
+    <title>Tous les plats</title>
+    <!-- Titre de la page, qui apparaîtra dans l'onglet du navigateur -->
+
+    <!-- Lien vers la feuille de style Bootstrap (framework CSS) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Lien vers la feuille de style personnalisée pour la page -->
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body class="body">
+    <!-- Corps de la page avec une classe "body" appliquée pour un style particulier -->
+
+    <!-- Section d'entête avec navigation -->
+    <header>
+      <!-- Barre de navigation avec logo et menu -->
+      <nav class="navbar navbar-expand-lg bg-danger bg-gradient">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <!-- Logo du site avec un lien vers la page d'accueil -->
+            <img
+              src="images_the_district/the_district_brand/logo_transparent.png"
+              alt="logo_transparent"
+              width="90px"
+            />
+          </a>
+          <button
+            class="navbar-toggler bg-light"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+            <!-- Icône de menu hamburger sur mobile -->
+          </button>
+
+          <!-- Menu de navigation collapsé sur petits écrans -->
+          <div
+            class="collapse navbar-collapse justify-content-evenly"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav fs-2">
+              <!-- Liens de navigation pour chaque page du site -->
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-white"
+                  aria-current="page"
+                  href="Accueil.html"
+                  >Accueil</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-white"
+                  aria-current="page"
+                  href="Categorie.html"
+                  >Catégorie</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-white"
+                  aria-current="page"
+                  href="Plats.html"
+                  >Plats</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-white"
+                  aria-current="page"
+                  href="Contact.html"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu principal de la page -->
+    <main>
+      <!-- Section avec une image de fond et une zone de recherche -->
+      <section
+        class="fond-image d-flex align-items-center justify-content-center mt-1"
+      ></section>
+
+      <section>
+        <!-- Titre de la section des plats -->
+        <h1 class="title d-flex justify-content-center fw-bold">
+          Tous les plats
+        </h1>
+
+        <!-- Grille de présentation des cartes de plats -->
+        <div class="tee container mt-4">
+          <!-- Première ligne de cartes avec images de plats -->
+          <div class="card box mx-auto" style="width: 28rem">
+            <img
+              class="card-img-top img-fluid"
+              src="images_the_district/food/Burger/nature-morte-delicieux-hamburger-americain_23-2149637312.jpg"
+              alt="Card image cap"
+              style="max-height: 357px"
+            />
+            <div class="card-body">
+              <p class="text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem
+                odio dolor illo consequuntur iste modi culpa. Laboriosam est nam
+                ducimus repellendus fugiat obcaecati dicta minima quos culpa
+                deserunt, officia voluptates.
+              </p>
+              <!-- Bouton pour commander le plat -->
+              <button
+                type="button"
+                class="btn btn-info text-danger float-center me-3"
+              >
+                Commander
+              </button>
+            </div>
+          </div>
+
+          <!-- Autres cartes de plats -->
+          <div class="card box mx-auto" style="width: 28rem">
+            <img
+              class="card-img-top img-fluid"
+              src="images_the_district/food/Pizza/pizza bolo.jpg"
+              alt="Card image cap"
+              style="max-height: 357px"
+            />
+            <div class="card-body">
+              <p class="text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia
+                accusamus iusto velit ad aspernatur saepe cum alias blanditiis
+                ipsa? Quidem recusandae voluptas tempora culpa dolor
+                exercitationem molestiae illum quas dolores.
+              </p>
+              <!-- Bouton pour commander -->
+              <button
+                type="button"
+                class="btn btn-info text-danger float-center me-3"
+              >
+                Commander
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="tee container mt-4">
+          <!-- Autres cartes de plats de la catégorie -->
+          <div class="card box mx-auto" style="width: 28rem">
+            <img
+              class="card-img-top img-fluid"
+              src="images_the_district/food/asian food/rouleaux-printemps_74190-3541.avif"
+              alt="Card image cap"
+              style="max-height: 357px"
+            />
+            <div class="card-body">
+              <p class="text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Ducimus earum nesciunt officia adipisci ea tempora, eligendi
+                nobis esse non repellendus quo. Veniam earum placeat fugiat,
+                saepe ipsam sint nesciunt. Dolor.
+              </p>
+              <!-- Bouton pour commander -->
+              <button
+                type="button"
+                class="btn btn-info text-danger float-center me-3"
+              >
+                Commander
+              </button>
+            </div>
+          </div>
+
+          <div class="card box mx-auto" style="width: 28rem">
+            <img
+              class="card-img-top img-fluid"
+              src="images_the_district/food/Pasta/cannellonis.jpg"
+              alt="Card image cap"
+              style="max-height: 357px"
+            />
+            <div class="card-body">
+              <p class="text">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolor
+                quasi incidunt porro sit in placeat qui. Atque quo laborum
+                repellendus dolorum sit autem eos porro tempore! Facere voluptas
+                veritatis corporis!
+              </p>
+              <!-- Bouton pour commander -->
+              <button
+                type="button"
+                class="btn btn-info text-danger float-center me-3"
+              >
+                <em>Commander</em>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <!-- Boutons de navigation pour avancer ou reculer entre les pages -->
+        <div class="container d-flex mt-4">
+          <button class="prevnext" type="btn" id="prev">Précédent</button>
+          <button class="prevnext" type="btn" id="next">Suivant</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section footer avec les liens vers les réseaux sociaux -->
+    <footer class="footer mt-4">
+      <div class="footer-container">
+        <ul class="social-links">
+          <!-- Liens vers les différents réseaux sociaux -->
+          <li>
+            <a href="https://www.facebook.com" target="_blank">
+              <img src="images_the_district/Fcabook.jpg" alt="Facebook" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.twitter.com" target="_blank">
+              <img src="images_the_district/Twitter.png" alt="Twitter" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com" target="_blank">
+              <img src="images_the_district/instagram.png" alt="Instagram" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com" target="_blank">
+              <img
+                src="images_the_district/the_district_brand/linkedin-brands-solid.svg"
+                alt="LinkedIn"
+              />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com" target="_blank">
+              <img src="youtube_1384028.png" alt="youtube" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.pinterest.com" target="_blank">
+              <img
+                src="images_the_district/the_district_brand/square-pinterest-brands.svg"
+                alt="pinterest"
+              />
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Script Bootstrap nécessaire pour les fonctionnalités interactives -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
